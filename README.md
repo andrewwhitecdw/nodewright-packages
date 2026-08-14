@@ -163,7 +163,7 @@ Each package follows the standard NodeWright package structure:
 - **`${SKYHOOK_DIR}/node-metadata`**: Directory of metadata related to the node
   - `${SKYHOOK_DIR}/node-metadata/labels.json`: json of all the labels on the node when the package was scheduled
   - `${SKYHOOK_DIR}/node-metadata/annotations.json`: json of all the annotations on the node when the package was scheduled
-  - `${SKYHOOKD_DIR}/node-metadata/packages.json`: Packages that have run on the node so far. `{'agent': <version>: 'packages: [{'name': str, 'version': str, 'image': str}, ...]}`
+  - `${SKYHOOK_DIR}/node-metadata/packages.json`: Packages that have run on the node so far. `{'agent': <version>: 'packages: [{'name': str, 'version': str, 'image': str}, ...]}`
 
 ## Building Packages
 
